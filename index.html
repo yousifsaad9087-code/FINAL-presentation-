@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sakhir Adventure Park · Senior Project I</title>
+<link rel="icon" href="assets/logo.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="gl"></canvas>
+<div id="shade"></div>
+<div id="labels"></div>
+
+<div id="stage">
+
+  <!-- 1 COVER -->
+  <section class="slide" data-k="cover">
+    <div class="cover-img"><img src="assets/cover_render.jpg" alt="Concept render of Sakhir Adventure Park"><span>Concept render</span></div>
+    <div class="cover-left">
+      <div class="rv" style="display:flex;align-items:center;gap:16px">
+        <img src="assets/logo.png" alt="University of Bahrain" style="height:62px">
+        <div class="small" style="letter-spacing:2px;font-weight:700;font-size:13px;color:var(--navy)">UNIVERSITY OF BAHRAIN<br>DEPARTMENT OF CIVIL ENGINEERING</div>
+      </div>
+      <div class="kicker rv" style="--d:1;margin-top:46px">Senior Project I · CENG 495</div>
+      <h1 class="big rv" style="--d:2">Sakhir<br>Adventure Park</h1>
+      <p class="lead rv" style="--d:3;max-width:600px">An indoor amusement park with a long-span steel dome and an integrated roller coaster</p>
+      <div class="chips rv" style="--d:4">
+        <div><b>80 m</b><span>dome span</span></div><div><b>35 m</b><span>height</span></div><div><b>1,000 m</b><span>roller coaster</span></div><div><b>1,067</b><span>parking bays</span></div><div><b>52%</b><span>solar share</span></div>
+      </div>
+      <p class="rv" style="--d:5;margin-top:30px;font-size:21px;line-height:1.6;color:var(--navy);font-weight:600">Yousif Saad Al-Sumait<br>Ahmed Mohammed Nazer<br>Mohamed Haitham Almulla</p>
+      <p class="rv sup" style="--d:6"><span>Supervisor</span> Dr. Nuha Jamal Alzayani<br><span>Co-supervisor</span> Dr. Muhammed Ajmal</p>
+    </div>
+  </section>
+
+  <!-- 2 CONTENTS -->
+  <section class="slide" data-k="contents">
+    <div class="panel wide" style="top:120px">
+      <h1 class="rv">Contents</h1>
+      <div class="parts">
+        <div class="part rv" style="--d:1"><div class="pk" style="color:var(--blue)">PART 1</div><h2>Introduction and site</h2>
+          <ul><li><i style="background:var(--orange)">01</i>Motivation and aim</li><li><i style="background:var(--blue)">02</i>Site and access</li><li><i style="background:var(--yellow);color:var(--navy)">03</i>Constraints and standards</li></ul></div>
+        <div class="part t rv" style="--d:2"><div class="pk" style="color:var(--orange)">PART 2</div><h2>Background and case studies</h2>
+          <ul><li><i style="background:var(--blue)">04</i>Historical background</li><li><i style="background:var(--yellow);color:var(--navy)">05</i>Dome and materials</li><li><i style="background:var(--orange)">06</i>Case studies</li><li><i style="background:var(--blue)">07</i>Our roller coaster</li></ul></div>
+        <div class="part rv" style="--d:3"><div class="pk" style="color:var(--navy)">PART 3</div><h2>Models, energy and next steps</h2>
+          <ul><li><i style="background:var(--yellow);color:var(--navy)">08</i>Methodology and models</li><li><i style="background:var(--orange)">09</i>Parking and energy</li><li><i style="background:var(--blue)">10</i>Solar PV</li><li><i style="background:var(--yellow);color:var(--navy)">11</i>Senior Project II</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 MOTIVATION -->
+  <section class="slide" data-k="why">
+    <div class="panel left">
+      <div class="kicker rv">Motivation</div>
+      <h1 class="rv" style="--d:1">Why an indoor park in Bahrain</h1>
+      <p class="lead rv" style="--d:2">From May to October, afternoons in Bahrain pass 40 °C and the coast stays humid, so family leisure moves indoors. Outdoor parks are busy in winter and quiet the rest of the year.</p>
+      <div class="stats c3 rv" style="--d:3">
+        <div class="stat o"><b><span data-count="40">40</span> °C+</b><span>summer afternoons</span></div>
+        <div class="stat"><b><span data-count="6">6</span> months</b><span>of hot season</span></div>
+        <div class="stat n"><b><span data-count="365">365</span> days</b><span>a year in operation</span></div>
+      </div>
+      <p class="quote rv" style="--d:4">A climate-controlled park next to Lost Paradise of Dilmun, Al Areen and the circuit gives families a place to go every day of the year.</p>
+    </div>
+  </section>
+
+  <!-- 4 AIM -->
+  <section class="slide" data-k="aim">
+    <div class="panel right" style="width:720px">
+      <div class="kicker rv">Aim and objectives</div>
+      <p class="rv" style="--d:1;font-size:20px;line-height:1.5"><b style="color:var(--blue)">Aim</b>&nbsp; A conceptual and preliminary design of Sakhir Adventure Park: a long-span steel dome over the ride hall, a concrete ring building for visitor services, and an integrated roller coaster.</p>
+      <div class="list">
+        <div class="row rv" style="--d:2"><div class="num">1</div><div><h3>Layout</h3><p>165 m × 175 m ground floor with an 80 m dome and a ring of rooms</p></div></div>
+        <div class="row rv" style="--d:3"><div class="num o">2</div><div><h3>Models</h3><p>AutoCAD plan, Revit 3D model and a SAP2000 structural model</p></div></div>
+        <div class="row rv" style="--d:4"><div class="num n">3</div><div><h3>Roller coaster</h3><p>About 1,000 m of track in 8 sections</p></div></div>
+        <div class="row rv" style="--d:5"><div class="num y">4</div><div><h3>Materials</h3><p>MERO-type nodes, bearings, glazing and cladding</p></div></div>
+        <div class="row rv" style="--d:6"><div class="num">5</div><div><h3>Energy</h3><p>Electrical demand and PV covering about half of it</p></div></div>
+        <div class="row rv" style="--d:7"><div class="num o">6</div><div><h3>Access</h3><p>Roads, 1,067 parking bays, bus and shuttle strategy</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 SITE -->
+  <section class="slide" data-k="site">
+    <div class="panel right" style="width:700px">
+      <div class="kicker rv">Site and access</div>
+      <h1 class="rv" style="--d:1">The site in Sakhir</h1>
+      <figure class="rv" style="--d:2"><img src="assets/regional.jpg" alt="Regional access route and site context"><figcaption>Regional access route and site context</figcaption></figure>
+      <div class="list" style="grid-template-columns:1fr 1fr;gap:16px 20px">
+        <div class="row rv" style="--d:3"><div class="num">1</div><div><h3>Inside the loop road</h3><p>just north of Lost Paradise of Dilmun</p></div></div>
+        <div class="row rv" style="--d:4"><div class="num o">2</div><div><h3>2.0 km access road</h3><p>to Gulf of Bahrain Road, junctions J1–J3</p></div></div>
+        <div class="row rv" style="--d:5"><div class="num n">3</div><div><h3>Bus route E2</h3><p>UoB to Exhibition World via Al Areen</p></div></div>
+        <div class="row rv" style="--d:6"><div class="num y">4</div><div><h3>Runway 1.4–1.5 km NE</h3><p>dome and crane heights need clearance</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 CONSTRAINTS -->
+  <section class="slide" data-k="cons">
+    <div class="panel right" style="width:730px;padding:34px 40px">
+      <div class="kicker rv">Constraints and standards</div>
+      <h1 class="rv" style="--d:1;font-size:34px">What limits the design</h1>
+      <div class="list" style="margin-top:16px;gap:10px">
+        <div class="row rv" style="--d:2"><div class="num o">↕</div><div><h3>Height</h3><p>Dome limited to 35 m; aviation and planning approval</p></div></div>
+        <div class="row rv" style="--d:3"><div class="num">↔</div><div><h3>Column-free hall</h3><p>80 m span with supports only at the perimeter</p></div></div>
+        <div class="row rv" style="--d:4"><div class="num o">☀</div><div><h3>Climate</h3><p>Heat, sun, humidity and dust</p></div></div>
+        <div class="row rv" style="--d:5"><div class="num">?</div><div><h3>Data</h3><p>No borehole data yet; ride loads are conceptual</p></div></div>
+      </div>
+      <table class="std rv" style="--d:6;margin-top:18px">
+        <tr><td>Planning</td><td>Bahrain Benayat regulations</td></tr>
+        <tr><td>Fire &amp; egress</td><td>Civil Defence / NFPA 101</td></tr>
+        <tr><td>Loads · Concrete · Steel</td><td>EN 1990/1991 · EN 1992 · EN 1993</td></tr>
+        <tr><td>Foundations</td><td>EN 1997 (Eurocode 7)</td></tr>
+        <tr><td>Rides</td><td>ASTM F2291, F1193, F770</td></tr>
+        <tr><td>Lifts &amp; escalators · Air</td><td>EN 81-20/70, EN 115-1 · ASHRAE 62.1</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <!-- 7 HISTORY -->
+  <section class="slide" data-k="history">
+    <div class="panel wide" style="top:110px;bottom:80px">
+      <div class="kicker rv">Historical background</div>
+      <h1 class="rv" style="--d:1">From ice slides to steel domes</h1>
+      <div class="tl" id="tl"><div class="axis"><i></i></div></div>
+      <p class="quote rv" style="--d:10;margin-top:0">Since the first enclosed coasters, the ride and its building have been designed together. This project follows the same approach.</p>
+    </div>
+  </section>
+
+  <!-- 8 DOME -->
+  <section class="slide" data-k="dome">
+    <div class="panel left" style="width:680px">
+      <div class="kicker rv">The dome</div>
+      <h1 class="rv" style="--d:1">Space frame and MERO nodes</h1>
+      <div class="stats c3 rv" style="--d:2;margin-top:18px">
+        <div class="stat"><b>80 m</b><span>span</span></div>
+        <div class="stat o"><b>35 m</b><span>height</span></div>
+        <div class="stat n"><b>16</b><span>columns at 22.5°</span></div>
+      </div>
+      <div class="rv" style="--d:3;display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px">
+        <figure style="margin:0"><img src="assets/mero.jpg" alt="MERO connection details" style="height:170px;object-fit:contain"><figcaption>MERO node: bolt, sleeve, cone, sphere</figcaption></figure>
+        <figure style="margin:0"><img src="assets/mero_support.jpg" alt="MERO support and bearing details" style="height:170px;object-fit:contain"><figcaption>Support with elastomeric bearing</figcaption></figure>
+      </div>
+      <div class="list" style="gap:10px;margin-top:16px">
+        <div class="rv" style="--d:4"><h2 style="font-size:18px;margin:0">Triangulated space frame</h2><p class="small">Members work mainly in axial force, so the roof is stiff and light for an 80 m span.</p></div>
+        <div class="rv" style="--d:5"><h2 style="font-size:18px;margin:0">Bearings with horizontal stops</h2><p class="small">The steel ring can expand with heat while lateral loads still pass to the columns.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9 MATERIALS (exploded view) -->
+  <section class="slide" data-k="materials">
+    <div class="panel left" style="width:690px">
+      <div class="kicker rv">Materials</div>
+      <h1 class="rv" style="--d:1">The park, layer by layer</h1>
+      <div class="cards" id="mats" style="grid-template-columns:1fr;gap:10px;margin-top:20px">
+        <div class="card click mat rv" style="--d:2" data-m="glass"><i style="background:#3F77C2"></i><div><h3>Blue insulated double glazing</h3><p class="small">Solar-control low-E units on the dome and the public façades</p></div></div>
+        <div class="card click mat rv" style="--d:3" data-m="steel"><i style="background:#8EA9D4"></i><div><h3>Steel CHS S355 + MERO nodes</h3><p class="small">Dome space frame, hot-dip galvanised or epoxy coated</p></div></div>
+        <div class="card click mat rv" style="--d:4" data-m="concrete"><i style="background:#B9BDC5"></i><div><h3>Concrete C30</h3><p class="small">16 dome columns, ring frame and 800 × 400 mm wall beams</p></div></div>
+        <div class="card click mat rv" style="--d:5" data-m="slab"><i style="background:#D6D2CA"></i><div><h3>200 mm RC slabs</h3><p class="small">First floor at +5.000 and roof at +11.000</p></div></div>
+        <div class="card click mat rv" style="--d:6" data-m="pv"><i style="background:#1A2A4C"></i><div><h3>550 W TOPCon PV</h3><p class="small">Four panels on each parking canopy, facing south</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10 CASE STUDIES 1 -->
+  <section class="slide" data-k="cases1">
+    <div class="panel wide" style="top:96px;bottom:70px;padding:32px 40px">
+      <div class="kicker rv">Case studies · 1 of 2</div>
+      <h1 class="rv" style="--d:1;font-size:36px">Coasters under a roof</h1>
+      <div class="case2">
+        <div class="case rv" style="--d:2">
+          <div class="ph2"><img src="assets/adventuredome.jpg" alt="Adventuredome, Las Vegas"><img src="assets/canyon_blaster.jpg" alt="Canyon Blaster under the space frame"></div>
+          <div class="ch"><h3>Adventuredome</h3><span>Las Vegas · 1993</span></div>
+          <ul class="facts"><li><b>≈ 20,000 m²</b> park under a steel space frame with tinted insulated glass</li><li><b>Canyon Blaster:</b> 739 m, 28.7 m high, 20.1 m drop, 66 km/h</li><li>Track on its own lattice towers, clear of the roof</li></ul>
+          <div class="lesson"><b>For our park</b> The closest precedent: almost the same height and drop as our coaster. We also put the coaster on independent supports.</div>
+        </div>
+        <div class="case rv" style="--d:3">
+          <div class="ph2"><img src="assets/storm_aerial.jpg" alt="Storm Coaster building, Dubai Hills Mall"><img src="assets/storm.jpg" alt="Storm Coaster render"></div>
+          <div class="ch"><h3>Storm Coaster</h3><span>Dubai Hills Mall · 2022</span></div>
+          <ul class="facts"><li><b>670–697 m</b> indoor coaster, 50 m vertical LSM launch, 77 km/h</li><li>Tubular-steel <b>diagrid</b> carries the building and the ride loads</li><li>Insulated composite panels, vibration-isolated glazing</li></ul>
+          <div class="lesson"><b>For our park</b> We keep the coaster separate from the dome, but adopt its vibration-isolated glazing and acoustic lining.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11 CASE STUDIES 2 -->
+  <section class="slide" data-k="cases2">
+    <div class="panel wide" style="top:96px;bottom:70px;padding:32px 40px">
+      <div class="kicker rv">Case studies · 2 of 2</div>
+      <h1 class="rv" style="--d:1;font-size:36px">Lessons from the region</h1>
+      <div class="case2">
+        <div class="case rv" style="--d:2">
+          <div class="ph2"><img src="assets/falcons_ride.jpg" alt="Falcons Flight render"><img src="assets/falcons_build.jpg" alt="Falcons Flight under construction"></div>
+          <div class="ch"><h3>Falcons Flight</h3><span>Six Flags Qiddiya · 2025</span></div>
+          <ul class="facts"><li><b>250 km/h</b>, 4.25 km of track, camelback 163–165 m high</li><li>Foundations limited to <b>1 mm</b> deflection under 250 kN</li><li>Micropiles and anchors on the escarpment; cranes up to 750 t</li></ul>
+          <div class="lesson"><b>For our park</b> Check the coaster supports for stiffness, not only strength, and do the ground investigation early.</div>
+        </div>
+        <div class="case rv" style="--d:3">
+          <div class="ph2 one"><div class="wg"><b>THE WATER GARDEN</b><span>Gufool, Manama</span></div></div>
+          <div class="ch"><h3>Water Garden</h3><span>Manama · reopened 2023</span></div>
+          <ul class="facts"><li>Family park since <b>1948</b>; its small steel coaster was removed in 2017</li><li>Reopened in January 2023 after a renovation of <b>BD 2.5 million+</b></li><li>Built in phases: boundary wall, guard room and substation first</li></ul>
+          <div class="lesson"><b>For our park</b> Deliver the electrical substation early, and irrigate the landscape with TSE.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 12 COMPARISON -->
+  <section class="slide" data-k="compare">
+    <div class="panel wide" style="top:104px;bottom:80px">
+      <div class="kicker rv">Comparison</div>
+      <h1 class="rv" style="--d:1">Our coaster next to the precedents</h1>
+      <div class="cmp rv" style="--d:2" id="cmp"></div>
+      <p class="small rv" style="--d:3;margin-top:8px">Falcons Flight bars are cut: its values are far off the scale of the other three.</p>
+    </div>
+  </section>
+
+  <!-- 13 COASTER 3D -->
+  <section class="slide" data-k="coaster">
+    <div class="panel left" style="width:670px">
+      <div class="kicker rv">Our roller coaster</div>
+      <h1 class="rv" style="--d:1">Inside and outside the dome</h1>
+      <div class="stats c2 rv" style="--d:2;margin-top:18px">
+        <div class="stat"><b>1,000 m</b><span>track in 8 sections</span></div>
+        <div class="stat o"><b>27–29 m</b><span>maximum rail elevation</span></div>
+        <div class="stat n"><b>70–80</b><span>km/h top speed</span></div>
+        <div class="stat"><b>1 train</b><span>6 cars × 4 riders (assumed)</span></div>
+      </div>
+      <div class="split rv" style="--d:3"><div style="background:var(--blue);color:#fff" data-w="65">65% indoor</div><div style="background:var(--yellow);color:var(--navy)" data-w="35">35% outdoor</div></div>
+      <div class="formula rv" style="--d:4"><b>v = √(2gh) = √(2 × 9.81 × 20 to 22) ≈ 71 to 75 km/h</b><br>Main drop 20–22 m · clothoid loop 16–19 m · own steel supports, separate from the dome</div>
+    </div>
+  </section>
+
+  <!-- 14 TRACK LAYOUT DRAWING -->
+  <section class="slide" data-k="track">
+    <div class="panel wide" style="top:90px;bottom:62px;padding:28px 40px">
+      <div class="kicker rv">Track layout</div>
+      <h1 class="rv" style="--d:1;font-size:34px">Eight sections, one circuit</h1>
+      <div class="trk">
+        <svg id="trkplan" viewBox="0 0 760 560"></svg>
+        <div id="trklegend"></div>
+      </div>
+      <svg id="trkprof" viewBox="0 0 1440 150"></svg>
+    </div>
+  </section>
+
+  <!-- 15 RIDE -->
+  <section class="slide" data-k="ride" data-title="Front-seat ride"></section>
+
+  <!-- 16 METHOD -->
+  <section class="slide" data-k="method">
+    <div class="panel bottom" style="padding:34px 42px 38px">
+      <div class="kicker rv">Methodology</div>
+      <h1 class="rv" style="--d:1">How we worked</h1>
+      <div class="flow">
+        <div class="st rv" style="--d:2"><div class="c" style="background:var(--blue)">01</div><h3>Site and data</h3><p>Aerial imagery, literature, codes and benchmarks</p></div>
+        <div class="st rv" style="--d:3"><div class="c" style="background:var(--orange)">02</div><h3>AutoCAD plan</h3><p>Dome, circulation ring, rooms and wall edge points</p></div>
+        <div class="st rv" style="--d:4"><div class="c" style="background:var(--navy)">03</div><h3>Revit model</h3><p>Dome, ring building and the full site with parking</p></div>
+        <div class="st rv" style="--d:5"><div class="c" style="background:var(--blue)">04</div><h3>SAP2000</h3><p>Columns, girders, wall beams, slabs and dome ties</p></div>
+        <div class="st rv" style="--d:6"><div class="c" style="background:var(--orange)">05</div><h3>Energy and PV</h3><p>Cooling load, electrical demand and PV sizing</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 17 SECTION -->
+  <section class="slide" data-k="section">
+    <div class="panel wide" style="top:96px;bottom:70px;padding:30px 40px">
+      <div class="kicker rv">Building section</div>
+      <h1 class="rv" style="--d:1;font-size:34px">One cut through the park</h1>
+      <svg id="sect" viewBox="0 0 1440 560"></svg>
+    </div>
+  </section>
+
+  <!-- 18 LAYOUT -->
+  <section class="slide" data-k="layout">
+    <div class="panel right" style="width:640px">
+      <div class="kicker rv">Ground-floor layout</div>
+      <h1 class="rv" style="--d:1">A ring around the dome</h1>
+      <div class="stats c2 rv" style="--d:2">
+        <div class="stat"><b>Ø 80 m</b><span>dome, 5,027 m²</span></div>
+        <div class="stat o"><b>29.9 m</b><span>open ring, 10,323 m²</span></div>
+        <div class="stat n"><b><span data-count="5993" data-sep="1">5,993</span> m²</b><span>rooms: F&amp;B, retail, prayer, plant</span></div>
+        <div class="stat"><b>165 × 175 m</b><span>building envelope</span></div>
+      </div>
+      <figure class="rv" style="--d:3;display:grid;grid-template-columns:170px 1fr;gap:16px;align-items:start"><img src="assets/plan.jpg" alt="AutoCAD ground-floor plan"><figcaption style="margin:0;font-style:normal;font-size:15.5px;color:var(--text);line-height:1.45"><b style="color:var(--navy)">Entrances and exits</b><br>Main lobby south (441 m²), secondary lobby east (175 m²), six emergency exits. Back-of-house on the north side, next to the service road.</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- 19 MODELS -->
+  <section class="slide" data-k="models">
+    <div class="panel left" style="width:680px">
+      <div class="kicker rv">Structural model</div>
+      <h1 class="rv" style="--d:1">Revit and SAP2000 models</h1>
+      <div class="rv" style="--d:2;display:grid;grid-template-columns:1.25fr 1fr;gap:14px;margin-top:18px">
+        <figure style="margin:0"><img src="assets/revit_elev.jpg" alt="Revit model of the dome" style="height:160px;object-fit:cover"><figcaption>Revit: dome on its perimeter columns</figcaption></figure>
+        <figure style="margin:0"><img src="assets/sap3d.jpg" alt="SAP2000 3D model" style="height:160px;object-fit:cover"><figcaption>SAP2000: dome, ties, building, slab</figcaption></figure>
+      </div>
+      <div class="stats c2 rv" style="--d:3">
+        <div class="stat sm"><b>16</b><span>dome columns at R = 40 m</span></div>
+        <div class="stat sm o"><b>42</b><span>radial wall beams, 800 × 400 mm, C30</span></div>
+        <div class="stat sm n"><b>+5 / +11</b><span>first floor and roof levels (m)</span></div>
+        <div class="stat sm"><b>16</b><span>W36X150 ties, span ≈ 29.9 m</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 20 PARKING -->
+  <section class="slide" data-k="parking">
+    <div class="panel left" style="width:690px">
+      <div class="kicker rv">Parking</div>
+      <h1 class="rv" style="--d:1">Three zones, <span data-count="1067" data-sep="1">1,067</span> bays</h1>
+      <div class="stats c3 rv" style="--d:2">
+        <div class="stat"><b data-count="331">331</b><span>Zone 1, south</span></div>
+        <div class="stat o"><b data-count="380">380</b><span>Zone 2, east</span></div>
+        <div class="stat n"><b data-count="356">356</b><span>Zone 3, north-west</span></div>
+      </div>
+      <p class="rv" style="--d:3;margin-top:20px;font-size:18px">Curved bands of 90° bays, 5.5 × 2.7 m, under canopies tilted 26° to the south. About 3,730 visitors can park at one time.</p>
+      <figure class="rv" style="--d:4"><img src="assets/bay_section.jpg" alt="Section through a parking bay and canopy"><figcaption>Section through a bay and its canopy</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- 21 ENERGY -->
+  <section class="slide" data-k="energy">
+    <div class="panel right" style="width:840px">
+      <div class="kicker rv">Energy</div>
+      <h1 class="rv" style="--d:1">How much electricity the park needs</h1>
+      <div class="bars rv" style="--d:2" id="bars"></div>
+      <div class="stats c3 rv" style="--d:3;margin-top:24px">
+        <div class="stat"><b><span data-count="4222" data-sep="1">4,222</span></b><span>MWh per year, estimated demand</span></div>
+        <div class="stat o"><b><span data-count="1270" data-sep="1">1,270</span> kW</b><span>maximum demand (diversity 0.8)</span></div>
+        <div class="stat n"><b><span data-count="55">55</span>%</b><span>of the energy is cooling (516 TR)</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 22 SOLAR -->
+  <section class="slide" data-k="solar">
+    <div class="panel left" style="width:690px">
+      <div class="kicker rv">Solar PV</div>
+      <h1 class="rv" style="--d:1">Solar canopies cover half the demand</h1>
+      <div class="rv" style="--d:2;display:grid;grid-template-columns:250px 1fr;gap:26px;align-items:center;margin-top:20px">
+        <div><div class="donut"><svg viewBox="0 0 200 200"><circle class="bg" cx="100" cy="100" r="80"/><circle class="fg" id="dn" cx="100" cy="100" r="80"/></svg>
+          <div class="mid"><b><span data-count="52">52</span>%</b><span>of annual demand</span></div></div>
+          <div class="legend"><span><i style="background:var(--blue)"></i>Solar PV</span><span><i style="background:#C9D2EA"></i>Grid (EWA)</span></div></div>
+        <div class="stats" style="grid-template-columns:1fr;gap:12px;margin:0">
+          <div class="stat sm"><b data-count="666">666</b><span>canopies with panels</span></div>
+          <div class="stat sm o"><b data-count="2664" data-sep="1">2,664</b><span>panels of 550 W</span></div>
+          <div class="stat sm n"><b><span data-count="1465" data-sep="1">1,465</span> kWp</b><span>installed capacity</span></div>
+          <div class="stat sm"><b><span data-count="2209" data-sep="1">2,209</span> MWh</b><span>per year at 4.13 kWh/kWp·day</span></div>
+        </div>
+      </div>
+      <div class="formula rv" style="--d:3"><b>Why 666 of the 1,067 canopies?</b><br>Panels on every canopy would cover 84%. The target is about 50%, so panels go on bands 1 and 2 of each zone; band 3 keeps its canopies for shade.</div>
+    </div>
+  </section>
+
+  <!-- 23 NEXT -->
+  <section class="slide" data-k="next">
+    <div class="panel bottom">
+      <div class="kicker rv">Senior Project II</div>
+      <h1 class="rv" style="--d:1">What comes next</h1>
+      <div class="cards" style="grid-template-columns:repeat(4,1fr)">
+        <div class="card rv" style="--d:2"><div class="no" style="color:var(--orange)">04</div><h3>Structural design</h3><p>Load combinations, dome and RC member design, connections</p></div>
+        <div class="card t rv" style="--d:3"><div class="no" style="color:var(--blue)">05</div><h3>Roller coaster</h3><p>Geometry, speed and acceleration profile, support structure</p></div>
+        <div class="card rv" style="--d:4"><div class="no" style="color:#C98A0B">06</div><h3>Foundations</h3><p>Site investigation, dome and coaster foundations, settlement</p></div>
+        <div class="card t rv" style="--d:5;display:grid;grid-template-columns:1fr 96px;gap:10px;align-items:center"><div><div class="no" style="color:var(--navy)">07</div><h3>Construction and cost</h3><p>Erection sequence, method and cost estimate</p></div><img src="assets/dome_erection.jpg" alt="Steel dome erection by crane" style="width:96px;height:96px;object-fit:cover;border-radius:8px"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 24 THANK YOU -->
+  <section class="slide" data-k="end">
+    <div class="panel left navy" style="top:230px;width:860px;padding:48px 52px">
+      <h1 class="big rv" style="color:#fff">Thank you</h1>
+      <p class="rv" style="--d:1;font-size:24px;color:var(--yellow);margin-top:14px">Questions are welcome</p>
+    </div>
+  </section>
+
+  <!-- 25 EXPLORE (backup for questions) -->
+  <section class="slide" data-k="explore">
+    <div class="panel right" style="width:380px;padding:28px 28px">
+      <div class="kicker">Explore the model</div>
+      <p class="small">Drag to rotate, scroll to zoom.</p>
+      <div class="tools" id="tools">
+        <div class="grp">SHOW</div>
+        <button data-t="clad">Dome glazing<em></em></button>
+        <button data-t="frame">Dome frame<em></em></button>
+        <button data-t="bldg">Ring building<em></em></button>
+        <button data-t="track">Roller coaster<em></em></button>
+        <button data-t="canopy">Parking canopies<em></em></button>
+        <button data-t="cars">Cars and palms<em></em></button>
+        <div class="grp">VIEW</div>
+        <div class="views">
+          <button data-v="aerial">Aerial</button><button data-v="inside">Inside the dome</button>
+          <button data-v="chase">Follow the train</button><button data-v="pov">Front seat</button>
+          <button data-v="top">Plan view</button><button data-v="explode">Layers</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<div id="chrome">
+  <div id="badge"></div>
+  <svg id="north" viewBox="0 0 54 54"><circle cx="27" cy="27" r="25" fill="rgba(21,33,92,.82)"/><path d="M27 9 L34 31 L27 27 L20 31 Z" fill="#F5B62E"/><text x="27" y="46" fill="#fff" font-size="11" font-weight="700" text-anchor="middle" font-family="Arial">N</text></svg>
+  <div id="foot">SAKHIR ADVENTURE PARK · SENIOR PROJECT I</div>
+  <div id="pg"></div>
+  <div id="prog"></div>
+</div>
+<div id="hud"><div class="sec"><small>SECTION</small><b id="h-sec">–</b></div><div><small>SPEED</small><b id="h-v">0</b> km/h</div><div><small>HEIGHT</small><b id="h-y">0</b> m</div></div>
+<div id="ridenote">Conceptual track path · front-seat view</div>
+<div id="notes"><div class="top"><span id="n-title"></span><span id="n-time">00:00</span></div><div id="n-body"></div></div>
+<div id="help">
+  <div><kbd>→</kbd><kbd>Space</kbd>next slide</div><div><kbd>←</kbd>previous slide</div><div><kbd>F</kbd>full screen</div>
+  <div><kbd>N</kbd>speaker notes and timer</div><div><kbd>B</kbd>black screen</div><div><kbd>Home</kbd><kbd>End</kbd>first / last slide</div>
+  <div>Drag the model to rotate it, scroll to zoom</div>
+</div>
+<div id="hint">Press F for full screen · ? for keys</div>
+<div id="black"></div>
+<div id="err">This presentation needs a browser with WebGL 2 (Chrome, Edge, Firefox or Safari 15+).</div>
+
+<script src="data/track.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/scene.js"></script>
+<script src="js/drawings.js"></script>
+<script src="js/deck.js"></script>
+</body>
+</html>
